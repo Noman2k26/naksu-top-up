@@ -1,0 +1,13 @@
+{
+  "name": "naksu-top-up",
+  "version": "1.0.0",
+  "private": true,
+  "description": "NAKSU TOP UP gaming top-up store starter",
+  "scripts": {
+    "start": "node --env-file-if-exists=.env server.js",
+    "dev": "node --watch server.js"
+  },
+  "engines": {
+    "node": ">=20.6"
+  }
+}

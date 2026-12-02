@@ -1,0 +1,77 @@
+{
+  "products": [
+    {
+      "id": "ff-100",
+      "game": "Free Fire",
+      "category": "Popular",
+      "title": "100 Diamonds",
+      "price": 85,
+      "description": "Free Fire diamond top-up",
+      "active": true
+    },
+    {
+      "id": "ff-210",
+      "game": "Free Fire",
+      "category": "Popular",
+      "title": "210 Diamonds",
+      "price": 165,
+      "description": "Free Fire diamond top-up",
+      "active": true
+    },
+    {
+      "id": "ff-530",
+      "game": "Free Fire",
+      "category": "Popular",
+      "title": "530 Diamonds",
+      "price": 405,
+      "description": "Free Fire diamond top-up",
+      "active": true
+    },
+    {
+      "id": "ff-1080",
+      "game": "Free Fire",
+      "category": "Popular",
+      "title": "1080 Diamonds",
+      "price": 805,
+      "description": "Free Fire diamond top-up",
+      "active": true
+    },
+    {
+      "id": "pubg-60",
+      "game": "PUBG Mobile",
+      "category": "Popular",
+      "title": "60 UC",
+      "price": 125,
+      "description": "PUBG Mobile UC top-up",
+      "active": true
+    },
+    {
+      "id": "pubg-325",
+      "game": "PUBG Mobile",
+      "category": "Popular",
+      "title": "325 UC",
+      "price": 625,
+      "description": "PUBG Mobile UC top-up",
+      "active": true
+    },
+    {
+      "id": "ml-86",
+      "game": "Mobile Legends",
+      "category": "More Games",
+      "title": "86 Diamonds",
+      "price": 145,
+      "description": "Mobile Legends diamonds",
+      "active": true
+    },
+    {
+      "id": "ml-172",
+      "game": "Mobile Legends",
+      "category": "More Games",
+      "title": "172 Diamonds",
+      "price": 285,
+      "description": "Mobile Legends diamonds",
+      "active": true
+    }
+  ],
+  "orders": []
+}
